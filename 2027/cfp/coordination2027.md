@@ -140,6 +140,7 @@ Members:
 - [Gidon Ernst](https://www.gidonernst.de/) (Ludwig-Maximilians-Universität München, Germany)
 - [Francisco Ferreira](https://franciscoferreira.org/) (University of London, United Kingdom)
 - [Fatemeh Ghassemi](http://fatemehghassemi.ir/) (Dâneshgâh-e Tehrân, Iran)
+- [Silvia Ghilezan](https://imft.ftn.uns.ac.rs/silvia/) (Univerzitet u Novom Sadu, Matematički institut Srpske akademije nauka i umetnosti, Serbia)
 - [Susanne Graf](https://www-verimag.imag.fr/~graf/) (Centre national de la recherche scientifique, France)
 - [Ludovic Henrio](https://lhenrio.github.io/) (École normale supérieure de Lyon, France)
 - [Thomas Troels Hildebrandt](https://orcid.org/0000-0002-7435-5563) (Københavns Universitet, Denmark)

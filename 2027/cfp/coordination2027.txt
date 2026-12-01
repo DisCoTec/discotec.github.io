@@ -134,6 +134,7 @@ Members:
 - Gidon Ernst (Ludwig-Maximilians-Universität München, Germany)
 - Francisco Ferreira (University of London, United Kingdom)
 - Fatemeh Ghassemi (Dâneshgâh-e Tehrân, Iran)
+- Silvia Ghilezan (Univerzitet u Novom Sadu, Matematički institut Srpske akademije nauka i umetnosti, Serbia)
 - Susanne Graf (Centre national de la recherche scientifique, France)
 - Ludovic Henrio (École normale supérieure de Lyon, France)
 - Thomas Troels Hildebrandt (Københavns Universitet, Denmark)
