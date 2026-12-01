@@ -11,9 +11,12 @@ COORDINATION 2027 is one of the three conferences of [DisCoTec 2027](.).
 <!-- * [Submission Link](#submission-link) --> 
 <!-- * [Submission Categories](#categories-of-papers) --> 
 
+- **2026-12-01**: Our [program committee](#PC-members) is now complete, and we thank [Katey A. DeBoard](mailto:kateydeboard@gmail.com) for designing [our poster](poster/coordination.pdf) presented below.
 - **2026-11-17**: We are pleased to have [Robert Rubbens](https://people.utwente.nl/r.b.rubbens) serving as our [Artefact Evaluation Committee chair](#AEC-chair) and now have more than [20 PC members](#PC-members). Our [call for paper](cfp/coordination2027.txt) is now available in pure text format as well.
 - **2026-10-28**: [Nobuko Yoshida](https://www.cs.ox.ac.uk/people/nobuko.yoshida/) will be [COORDINATION invited speaker](./invited#Nobuko-Yoshida-COORDINATION).
 - **2026-10-21**: First call for papers released.
+
+![Coordination poster](poster/coordination.jpeg){: .center style="max-width: 60%;"} 
 
 ### Important Dates
 
