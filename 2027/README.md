@@ -36,6 +36,24 @@ One of these papers will further receive the DisCoTec-wide best paper award.
 
 The best papers of the past three editions of DisCoTec are the following:
 
+[2026](/2026/)
+: COORDINATION
+  : Runtime adaptation as a programming pattern in service composition ([DOI](https://doi.org/10.1007/978-3-032-28358-0_8))
+  
+    by Carlos Gustavo Lopez Pombo, Pablo Montepagano, and Emilio Tuosto.
+
+<!--
+: DAIS and DisCoTec-wide
+  : Hybrid CPU/Memory Elastic Scaling for Distributed Stream Processing ([DOI](https://doi.org/10.1007/978-3-031-95728-4_6))
+  
+    by Donatien Schmitz, Guillaume Rosinosky and Etienne Rivière 
+  
+: FORTE
+  :  Revisited Convergence of a Self-Stabilizing BFS Spanning Tree Algorithm ([DOI](https://doi.org/10.1007/978-3-031-95497-9_9))
+  
+    by Karine Altisen and Marius Bozga
+-->
+
 [2025](/2025/)
 : COORDINATION
   : Verified Parameterized Choreographies ([DOI](https://doi.org/10.1007/978-3-031-95589-1_3))
