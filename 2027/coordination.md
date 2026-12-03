@@ -246,6 +246,7 @@ Below we list the acceptable and unacceptable uses of generative AI for authors.
 ### Review
 
 The review process is **single-anonymous**. The Program Committee will strive to provide at least three reviews per paper.
+The use of LLMs to assist in the review process will not be permitted, and **reviews will be produced exclusively and in person by the PC members (possibly with assistance of a trusted subreviewer under the same conditions).**
 
 ### Publication
 
