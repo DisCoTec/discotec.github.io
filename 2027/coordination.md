@@ -224,7 +224,7 @@ Below we list the acceptable and unacceptable uses of generative AI for authors.
 ##### Unacceptable Uses:
 
 - It is not acceptable to use generative AI to draft paper sections. In essence, papers MUST be written by humans.
-- It is not acceptable to use generative AI-created visuals (images or videos). Specific exceptions are included in the [Springer Nature AI Policy](https://www.springer.com/us/editorial-policies/artificial-intelligence--ai-/25428500); licensed visuals, AI-focused research images, or those created with verifiable scientific tools. All approved AI-generated visuals must be **explicitly labeled as AI-generated**.
+- It is not acceptable to use generative AI-created visuals (images or videos). Specific exceptions are included in the [Springer Nature AI Policy](https://link.springer.com/brands/springer/journal-policies#Artificial%20intelligence%20(AI)); licensed visuals, AI-focused research images, or those created with verifiable scientific tools. All approved AI-generated visuals must be **explicitly labeled as AI-generated**.
 
 ##### Acceptable Uses:
 
