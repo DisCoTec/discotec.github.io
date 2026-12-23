@@ -22,7 +22,9 @@ DisCoTec 2026 will host the following invited speakers.
 [See here](./invited) for details.
 
 ### Keynote Talks
-* TBA
+* Nobuko Yoshida - [COORDINATION 2027](coordination)
+* Sara Bouchenak - [DAIS 2027](dais)
+* Clara Schneidewind - [FORTE 2027](forte)
 
 ### Tutorials
 * TBA
@@ -42,17 +44,15 @@ The best papers of the past three editions of DisCoTec are the following:
   
     by Carlos Gustavo Lopez Pombo, Pablo Montepagano, and Emilio Tuosto.
 
-<!--
 : DAIS and DisCoTec-wide
-  : Hybrid CPU/Memory Elastic Scaling for Distributed Stream Processing ([DOI](https://doi.org/10.1007/978-3-031-95728-4_6))
+  : Efficient Federated Search for Retrieval-Augmented Generation using Lightweight Routing ([DOI](https://doi.org/10.1007/978-3-032-27358-1_1))
   
-    by Donatien Schmitz, Guillaume Rosinosky and Etienne Rivière 
+    by Akash Dhasade, Rachid Guerraoui, Anne-Marie Kermarrec, Diana Petrescu, Rafael Pires, Mathis Randl & Martijn de Vos
   
 : FORTE
-  :  Revisited Convergence of a Self-Stabilizing BFS Spanning Tree Algorithm ([DOI](https://doi.org/10.1007/978-3-031-95497-9_9))
+  :  Soundness of Typed Transitions in the Linear Pi Calculus ([DOI](https://doi.org/10.1007/978-3-032-28187-6_7))
   
-    by Karine Altisen and Marius Bozga
--->
+    by Adrian Francalanza, Marco Giunti & Antonio Ravara
 
 [2025](/2025/)
 : COORDINATION
