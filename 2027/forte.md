@@ -13,8 +13,6 @@ FORTE 2027 is one of the three conferences of [DisCoTec 2027](.), the 22th Inter
 * [Program Committee](#program-committee-chairs)
 * [Contact](#more-information)
 
-* **[Proceedings](#proceedings)**:
-
 ## Topics of Interest
 FORTE 2027 is a forum for fundamental research on theory, models, tools, and applications for distributed systems.
 
@@ -79,7 +77,6 @@ Go to the [**dedicated page**](accepted-papers)
 
 ### Proceedings
 
-TBA
 <!-- The proceedings of FORTE 26 are published as Springer [LNCS Volume 16589](https://link.springer.com/book/9783032281869) -->
 
 
@@ -98,31 +95,31 @@ TBA
 * [Peter Thiemann][PeterWeb] (Universität Freiburg, Germany)
 
 ## Program Committee Members
-- [Rabéa Ameur-Boulifa](https://www.telecom-paris.fr/rabea-ameur-boulifa), Télécom Paris
-- [Marco Bernardo](http://www.sti.uniurb.it/bernardo/), University of Urbino
-- [Nathalie Bertrand](https://people.rennes.inria.fr/Nathalie.Bertrand/), INRIA
-- [Benjamin Bisping](https://bbisping.de/), CentraleSupélec
-- [Laura Bocchi](https://www.kent.ac.uk/school-of-computing/people/3119/bocchi-laura), University of Kent
-- [Ilaria Castellani](https://www-sop.inria.fr/members/Ilaria.Castellani/), INRIA
-- [Flavio Corradini](https://computerscience.unicam.it/corradini/), University of Camerino
-- [Silvia Crafa](https://www.math.unipd.it/~crafa/), University of Padova
-- [Ornela Dardha](https://www.dcs.gla.ac.uk/~ornela/), School of Computing Science, University of Glasgow
-- [Pedro R. D'Argenio](https://cs.famaf.unc.edu.ar/~dargenio/), Universidad Nacional de Córdoba - CONICET
-- [Simon Fowler](https://simonjf.com/), University of Glasgow
-- [Paola Giannini](https://people.unipmn.it/giannini/), Computer Science Institute, DiSSTE, Università del Piemonte Orientale
-- [Hannah Gommerstadt](https://www.cs.vassar.edu/~hgommerstadt/), Vassar College
-- [Daniele Gorla](https://sites.google.com/uniroma1.it/gorla), University of Rome "La Sapienza", Computer Science Department
-- [Sung-Shik Jongmans](https://sungshik.github.io/), University of Groningen
-- [Carlos Gustavo Lopez Pombo](https://dblp.org/pid/07/1870.html), Escuela de Producción, Tecnología y Medio Ambiente, Universidad Nacional de Río Negro and CONICET
-- [Fabrizio Montesi](https://www.fabriziomontesi.com/), University of Southern Denmark
-- [Carlos Olarte](https://sites.google.com/site/carlosolarte), LIPN, Université Sorbonne Paris Nord
-- [Marco Peressotti](https://marcoperessotti.com/), University of Southern Denmark
-- [Jean-Pierre Talpin](https://www.irisa.fr/prive/talpin), INRIA
-- [Bernardo Toninho](https://web.tecnico.ulisboa.pt/bernardo.toninho/), Instituto Superior Técnico and INESC-ID
-- [Rob van Glabbeek](https://theory.stanford.edu/~rvg/), University of Edinburgh
-- [Shoji Yuen](https://profs.provost.nagoya-u.ac.jp/html/100001809_en.html), Nagoya University
-- [George Zakhour](https://grgz.me/), University of St.Gallen
-- [Gianluigi Zavattaro](https://www.unibo.it/sitoweb/gianluigi.zavattaro/en), Department of Computer Science and Engineering, University of Bologna
+- [Rabéa Ameur-Boulifa](https://www.telecom-paris.fr/rabea-ameur-boulifa), Télécom Paris, France
+- [Marco Bernardo](http://www.sti.uniurb.it/bernardo/), University of Urbino, Italy
+- [Nathalie Bertrand](https://people.rennes.inria.fr/Nathalie.Bertrand/), INRIA, France
+- [Benjamin Bisping](https://bbisping.de/), CentraleSupélec, France
+- [Laura Bocchi](https://www.kent.ac.uk/school-of-computing/people/3119/bocchi-laura), University of Kent, United Kingdom
+- [Ilaria Castellani](https://www-sop.inria.fr/members/Ilaria.Castellani/), INRIA, France
+- [Flavio Corradini](https://computerscience.unicam.it/corradini/), University of Camerino, Italy
+- [Silvia Crafa](https://www.math.unipd.it/~crafa/), University of Padova, Italy
+- [Ornela Dardha](https://www.dcs.gla.ac.uk/~ornela/), School of Computing Science, University of Glasgow, United Kingdom
+- [Pedro R. D'Argenio](https://cs.famaf.unc.edu.ar/~dargenio/), Universidad Nacional de Córdoba - CONICET, Argentina
+- [Simon Fowler](https://simonjf.com/), University of Glasgow, United Kingdom
+- [Paola Giannini](https://people.unipmn.it/giannini/), Computer Science Institute, DiSSTE, Università del Piemonte Orientale, Italy
+- [Hannah Gommerstadt](https://www.cs.vassar.edu/~hgommerstadt/), Vassar College, United States
+- [Daniele Gorla](https://sites.google.com/uniroma1.it/gorla), University of Rome "La Sapienza", Computer Science Department, Italy
+- [Sung-Shik Jongmans](https://sungshik.github.io/), University of Groningen, Netherlands
+- [Carlos Gustavo Lopez Pombo](https://dblp.org/pid/07/1870.html), Escuela de Producción, Tecnología y Medio Ambiente, Universidad Nacional de Río Negro and CONICET, Argentina
+- [Fabrizio Montesi](https://www.fabriziomontesi.com/), University of Southern Denmark, Denmark
+- [Carlos Olarte](https://sites.google.com/site/carlosolarte), LIPN, Université Sorbonne Paris Nord, France
+- [Marco Peressotti](https://marcoperessotti.com/), University of Southern Denmark, Denmark
+- [Jean-Pierre Talpin](https://www.irisa.fr/prive/talpin), INRIA, France
+- [Bernardo Toninho](https://web.tecnico.ulisboa.pt/bernardo.toninho/), Instituto Superior Técnico and INESC-ID, Portugal
+- [Rob van Glabbeek](https://theory.stanford.edu/~rvg/), University of Edinburgh, United Kingdom
+- [Shoji Yuen](https://profs.provost.nagoya-u.ac.jp/html/100001809_en.html), Nagoya University, Japan
+- [George Zakhour](https://grgz.me/), University of St.Gallen, Switzerland
+- [Gianluigi Zavattaro](https://www.unibo.it/sitoweb/gianluigi.zavattaro/en), Department of Computer Science and Engineering, University of Bologna, Italy
 
 ## Artefact Evaluation Committee chair
 * [Matthew Alan Le Brun]()
